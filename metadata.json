@@ -1,0 +1,8 @@
+{
+  "name": "Bible Voice Parser",
+  "description": "Sandbox to test voice recognition and regex parsing for bible verses.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
